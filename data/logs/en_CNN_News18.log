@@ -1,0 +1,9 @@
+2024-07-26 17:11:46,023 - INFO - Processing link 1/3: https://www.youtube.com/watch?v=KENvJGIOfRY
+2024-07-26 17:11:46,023 - INFO - Trying to get video info
+2024-07-26 17:11:48,536 - INFO - Video information saved to ../data/video_info/failed_videos.csv
+2024-07-26 17:11:48,536 - INFO - Processing link 2/3: https://www.youtube.com/watch?v=gUqW0EpvdfI
+2024-07-26 17:11:48,536 - INFO - Trying to get video info
+2024-07-26 17:11:50,891 - INFO - Video information saved to ../data/video_info/failed_videos.csv
+2024-07-26 17:11:50,891 - INFO - Processing link 3/3: https://www.youtube.com/watch?v=5IiP7TdPpj4
+2024-07-26 17:11:50,892 - INFO - Trying to get video info
+2024-07-26 17:11:53,235 - INFO - Video information saved to ../data/video_info/failed_videos.csv

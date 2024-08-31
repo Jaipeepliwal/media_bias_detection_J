@@ -1,0 +1,852 @@
+2024-08-07 15:35:47,912 - INFO - Processing link 1/284: https://www.youtube.com/watch?v=-1yzjf_dwbk
+2024-08-07 15:35:47,912 - INFO - Trying to get video info
+2024-08-07 15:35:49,675 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:35:49,675 - INFO - Processing link 2/284: https://www.youtube.com/watch?v=779HPT6z_A0
+2024-08-07 15:35:49,675 - INFO - Trying to get video info
+2024-08-07 15:35:51,416 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:35:51,416 - INFO - Processing link 3/284: https://www.youtube.com/watch?v=SBvSq3Hfve0
+2024-08-07 15:35:51,417 - INFO - Trying to get video info
+2024-08-07 15:35:52,946 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:35:52,946 - INFO - Processing link 4/284: https://www.youtube.com/watch?v=ZhE48nZPo_0
+2024-08-07 15:35:52,946 - INFO - Trying to get video info
+2024-08-07 15:35:54,327 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:35:54,327 - INFO - Processing link 5/284: https://www.youtube.com/watch?v=9qa5Iy9iRKQ
+2024-08-07 15:35:54,327 - INFO - Trying to get video info
+2024-08-07 15:35:55,773 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:35:55,774 - INFO - Processing link 6/284: https://www.youtube.com/watch?v=jgk7w0-i6pQ
+2024-08-07 15:35:55,774 - INFO - Trying to get video info
+2024-08-07 15:35:57,385 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:35:57,385 - INFO - Processing link 7/284: https://www.youtube.com/watch?v=fIBt6FrPA3c
+2024-08-07 15:35:57,385 - INFO - Trying to get video info
+2024-08-07 15:35:58,877 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:35:58,877 - INFO - Processing link 8/284: https://www.youtube.com/watch?v=A25TDJGbuTM
+2024-08-07 15:35:58,877 - INFO - Trying to get video info
+2024-08-07 15:36:00,372 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:00,373 - INFO - Processing link 9/284: https://www.youtube.com/watch?v=WNxHZd4gJxI
+2024-08-07 15:36:00,373 - INFO - Trying to get video info
+2024-08-07 15:36:01,935 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:01,935 - INFO - Processing link 10/284: https://www.youtube.com/watch?v=lvnpruBv2rg
+2024-08-07 15:36:01,935 - INFO - Trying to get video info
+2024-08-07 15:36:03,322 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:03,322 - INFO - Processing link 11/284: https://www.youtube.com/watch?v=P49OxKFqvmk
+2024-08-07 15:36:03,323 - INFO - Trying to get video info
+2024-08-07 15:36:04,674 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:04,674 - INFO - Processing link 12/284: https://www.youtube.com/watch?v=GL6BTm9aoYU
+2024-08-07 15:36:04,674 - INFO - Trying to get video info
+2024-08-07 15:36:06,103 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:06,103 - INFO - Processing link 13/284: https://www.youtube.com/watch?v=cYB0oM9HunM
+2024-08-07 15:36:06,103 - INFO - Trying to get video info
+2024-08-07 15:36:08,460 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:08,460 - INFO - Processing link 14/284: https://www.youtube.com/watch?v=N2urbbf0_EQ
+2024-08-07 15:36:08,460 - INFO - Trying to get video info
+2024-08-07 15:36:09,877 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:09,877 - INFO - Processing link 15/284: https://www.youtube.com/watch?v=nFqu4T2N3_M
+2024-08-07 15:36:09,878 - INFO - Trying to get video info
+2024-08-07 15:36:11,513 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:11,513 - INFO - Processing link 16/284: https://www.youtube.com/watch?v=viwNQ7yynmc
+2024-08-07 15:36:11,513 - INFO - Trying to get video info
+2024-08-07 15:36:13,187 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:13,187 - INFO - Processing link 17/284: https://www.youtube.com/watch?v=iHdHcUT0qUU
+2024-08-07 15:36:13,188 - INFO - Trying to get video info
+2024-08-07 15:36:15,520 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:15,521 - INFO - Processing link 18/284: https://www.youtube.com/watch?v=djQZEHCnjj0
+2024-08-07 15:36:15,521 - INFO - Trying to get video info
+2024-08-07 15:36:17,176 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:17,176 - INFO - Processing link 19/284: https://www.youtube.com/watch?v=yBtPmwjW4kk
+2024-08-07 15:36:17,176 - INFO - Trying to get video info
+2024-08-07 15:36:18,583 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:18,583 - INFO - Processing link 20/284: https://www.youtube.com/watch?v=fLO_CmR-Ne4
+2024-08-07 15:36:18,584 - INFO - Trying to get video info
+2024-08-07 15:36:20,137 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:20,138 - INFO - Processing link 21/284: https://www.youtube.com/watch?v=4yIvqA4c388
+2024-08-07 15:36:20,138 - INFO - Trying to get video info
+2024-08-07 15:36:21,715 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:21,715 - INFO - Processing link 22/284: https://www.youtube.com/watch?v=-p61n0DYAXU
+2024-08-07 15:36:21,715 - INFO - Trying to get video info
+2024-08-07 15:36:23,182 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:23,183 - INFO - Processing link 23/284: https://www.youtube.com/watch?v=dVId8dVk6C4
+2024-08-07 15:36:23,183 - INFO - Trying to get video info
+2024-08-07 15:36:24,742 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:24,743 - INFO - Processing link 24/284: https://www.youtube.com/watch?v=Emr68M7TtJY
+2024-08-07 15:36:24,743 - INFO - Trying to get video info
+2024-08-07 15:36:26,110 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:26,110 - INFO - Processing link 25/284: https://www.youtube.com/watch?v=onLCjIbgxrI
+2024-08-07 15:36:26,110 - INFO - Trying to get video info
+2024-08-07 15:36:27,705 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:27,705 - INFO - Processing link 26/284: https://www.youtube.com/watch?v=q4uPK7sM4Yw
+2024-08-07 15:36:27,706 - INFO - Trying to get video info
+2024-08-07 15:36:29,125 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:29,126 - INFO - Processing link 27/284: https://www.youtube.com/watch?v=_WhNFhabl4k
+2024-08-07 15:36:29,126 - INFO - Trying to get video info
+2024-08-07 15:36:30,665 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:30,666 - INFO - Processing link 28/284: https://www.youtube.com/watch?v=F8uKXpGFqYY
+2024-08-07 15:36:30,666 - INFO - Trying to get video info
+2024-08-07 15:36:32,009 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:32,009 - INFO - Processing link 29/284: https://www.youtube.com/watch?v=QVEkYglMZus
+2024-08-07 15:36:32,009 - INFO - Trying to get video info
+2024-08-07 15:36:33,436 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:33,437 - INFO - Processing link 30/284: https://www.youtube.com/watch?v=KKbL60n0MSg
+2024-08-07 15:36:33,437 - INFO - Trying to get video info
+2024-08-07 15:36:34,861 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:34,862 - INFO - Processing link 31/284: https://www.youtube.com/watch?v=GyoTD5yVung
+2024-08-07 15:36:34,862 - INFO - Trying to get video info
+2024-08-07 15:36:36,415 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:36,416 - INFO - Processing link 32/284: https://www.youtube.com/watch?v=6aNgj3Wgpe4
+2024-08-07 15:36:36,416 - INFO - Trying to get video info
+2024-08-07 15:36:38,035 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:38,035 - INFO - Processing link 33/284: https://www.youtube.com/watch?v=7z5fptdqYjA
+2024-08-07 15:36:38,035 - INFO - Trying to get video info
+2024-08-07 15:36:39,690 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:39,690 - INFO - Processing link 34/284: https://www.youtube.com/watch?v=rw8EnlWXNb4
+2024-08-07 15:36:39,690 - INFO - Trying to get video info
+2024-08-07 15:36:41,291 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:41,291 - INFO - Processing link 35/284: https://www.youtube.com/watch?v=y-n2O6DRVIc
+2024-08-07 15:36:41,292 - INFO - Trying to get video info
+2024-08-07 15:36:42,748 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:42,749 - INFO - Processing link 36/284: https://www.youtube.com/watch?v=XzmSurVzUcs
+2024-08-07 15:36:42,749 - INFO - Trying to get video info
+2024-08-07 15:36:44,259 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:44,260 - INFO - Processing link 37/284: https://www.youtube.com/watch?v=1WDKWfjIAxo
+2024-08-07 15:36:44,260 - INFO - Trying to get video info
+2024-08-07 15:36:45,821 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:45,821 - INFO - Processing link 38/284: https://www.youtube.com/watch?v=__s4ze55QIo
+2024-08-07 15:36:45,821 - INFO - Trying to get video info
+2024-08-07 15:36:47,357 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:47,357 - INFO - Processing link 39/284: https://www.youtube.com/watch?v=btaWAhI2bng
+2024-08-07 15:36:47,358 - INFO - Trying to get video info
+2024-08-07 15:36:49,087 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:49,088 - INFO - Processing link 40/284: https://www.youtube.com/watch?v=CCfxfkRwHAY
+2024-08-07 15:36:49,088 - INFO - Trying to get video info
+2024-08-07 15:36:50,606 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:50,606 - INFO - Processing link 41/284: https://www.youtube.com/watch?v=SXawVxiyvEs
+2024-08-07 15:36:50,606 - INFO - Trying to get video info
+2024-08-07 15:36:51,977 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:51,977 - INFO - Processing link 42/284: https://www.youtube.com/watch?v=k9OV_8fYYd8
+2024-08-07 15:36:51,978 - INFO - Trying to get video info
+2024-08-07 15:36:53,418 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:53,418 - INFO - Processing link 43/284: https://www.youtube.com/watch?v=rinVJxn1390
+2024-08-07 15:36:53,419 - INFO - Trying to get video info
+2024-08-07 15:36:54,931 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:54,931 - INFO - Processing link 44/284: https://www.youtube.com/watch?v=YXGoHSUlRG0
+2024-08-07 15:36:54,931 - INFO - Trying to get video info
+2024-08-07 15:36:56,471 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:56,472 - INFO - Processing link 45/284: https://www.youtube.com/watch?v=YkN6I6FYTwQ
+2024-08-07 15:36:56,472 - INFO - Trying to get video info
+2024-08-07 15:36:57,998 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:57,998 - INFO - Processing link 46/284: https://www.youtube.com/watch?v=Gc1bmBLrgrY
+2024-08-07 15:36:57,999 - INFO - Trying to get video info
+2024-08-07 15:36:59,529 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:36:59,530 - INFO - Processing link 47/284: https://www.youtube.com/watch?v=EAJZ5MM_t-Q
+2024-08-07 15:36:59,530 - INFO - Trying to get video info
+2024-08-07 15:37:00,913 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:00,914 - INFO - Processing link 48/284: https://www.youtube.com/watch?v=5OosGMWZmpo
+2024-08-07 15:37:00,914 - INFO - Trying to get video info
+2024-08-07 15:37:03,184 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:03,184 - INFO - Processing link 49/284: https://www.youtube.com/watch?v=wSNDm5nB9oM
+2024-08-07 15:37:03,184 - INFO - Trying to get video info
+2024-08-07 15:37:04,578 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:04,579 - INFO - Processing link 50/284: https://www.youtube.com/watch?v=OqQ4aZbXS7Y
+2024-08-07 15:37:04,579 - INFO - Trying to get video info
+2024-08-07 15:37:05,985 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:05,986 - INFO - Processing link 51/284: https://www.youtube.com/watch?v=pDGRvNGb7QQ
+2024-08-07 15:37:05,986 - INFO - Trying to get video info
+2024-08-07 15:37:07,524 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:07,524 - INFO - Processing link 52/284: https://www.youtube.com/watch?v=KnywdR6yhls
+2024-08-07 15:37:07,524 - INFO - Trying to get video info
+2024-08-07 15:37:08,938 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:08,938 - INFO - Processing link 53/284: https://www.youtube.com/watch?v=2m8w7F7l-VE
+2024-08-07 15:37:08,939 - INFO - Trying to get video info
+2024-08-07 15:37:10,510 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:10,510 - INFO - Processing link 54/284: https://www.youtube.com/watch?v=3r0D1E95_n8
+2024-08-07 15:37:10,511 - INFO - Trying to get video info
+2024-08-07 15:37:11,932 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:11,933 - INFO - Processing link 55/284: https://www.youtube.com/watch?v=TgXXZ3-frVE
+2024-08-07 15:37:11,933 - INFO - Trying to get video info
+2024-08-07 15:37:13,474 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:13,475 - INFO - Processing link 56/284: https://www.youtube.com/watch?v=ZMjpW1oNI_Y
+2024-08-07 15:37:13,475 - INFO - Trying to get video info
+2024-08-07 15:37:14,899 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:14,899 - INFO - Processing link 57/284: https://www.youtube.com/watch?v=e98hfM7dwDM
+2024-08-07 15:37:14,900 - INFO - Trying to get video info
+2024-08-07 15:37:16,437 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:16,437 - INFO - Processing link 58/284: https://www.youtube.com/watch?v=tvHHBp4I-Kk
+2024-08-07 15:37:16,437 - INFO - Trying to get video info
+2024-08-07 15:37:17,969 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:17,969 - INFO - Processing link 59/284: https://www.youtube.com/watch?v=206qjTO6LbU
+2024-08-07 15:37:17,969 - INFO - Trying to get video info
+2024-08-07 15:37:19,468 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:19,468 - INFO - Processing link 60/284: https://www.youtube.com/watch?v=-_njytubfCY
+2024-08-07 15:37:19,468 - INFO - Trying to get video info
+2024-08-07 15:37:20,938 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:20,939 - INFO - Processing link 61/284: https://www.youtube.com/watch?v=QBjGRnTOZ9s
+2024-08-07 15:37:20,939 - INFO - Trying to get video info
+2024-08-07 15:37:22,364 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:22,364 - INFO - Processing link 62/284: https://www.youtube.com/watch?v=L3j11q244L4
+2024-08-07 15:37:22,364 - INFO - Trying to get video info
+2024-08-07 15:37:23,743 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:23,743 - INFO - Processing link 63/284: https://www.youtube.com/watch?v=xLYcsbFibXw
+2024-08-07 15:37:23,744 - INFO - Trying to get video info
+2024-08-07 15:37:25,251 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:25,252 - INFO - Processing link 64/284: https://www.youtube.com/watch?v=ylfr7IA9NGM
+2024-08-07 15:37:25,252 - INFO - Trying to get video info
+2024-08-07 15:37:26,669 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:26,669 - INFO - Processing link 65/284: https://www.youtube.com/watch?v=kJHJ_rewFI4
+2024-08-07 15:37:26,669 - INFO - Trying to get video info
+2024-08-07 15:37:28,208 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:28,208 - INFO - Processing link 66/284: https://www.youtube.com/watch?v=RgIfh8--Rbo
+2024-08-07 15:37:28,208 - INFO - Trying to get video info
+2024-08-07 15:37:29,850 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:29,850 - INFO - Processing link 67/284: https://www.youtube.com/watch?v=2pAKKdQMbtU
+2024-08-07 15:37:29,851 - INFO - Trying to get video info
+2024-08-07 15:37:31,183 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:31,183 - INFO - Processing link 68/284: https://www.youtube.com/watch?v=tSgwEXeKiQg
+2024-08-07 15:37:31,183 - INFO - Trying to get video info
+2024-08-07 15:37:32,824 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:32,825 - INFO - Processing link 69/284: https://www.youtube.com/watch?v=IwpuqPZnxxw
+2024-08-07 15:37:32,825 - INFO - Trying to get video info
+2024-08-07 15:37:34,351 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:34,351 - INFO - Processing link 70/284: https://www.youtube.com/watch?v=4TZniCxkM7Q
+2024-08-07 15:37:34,351 - INFO - Trying to get video info
+2024-08-07 15:37:35,790 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:35,791 - INFO - Processing link 71/284: https://www.youtube.com/watch?v=N4PSsAIVVug
+2024-08-07 15:37:35,791 - INFO - Trying to get video info
+2024-08-07 15:37:37,355 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:37,355 - INFO - Processing link 72/284: https://www.youtube.com/watch?v=_Lm8VUUQFds
+2024-08-07 15:37:37,355 - INFO - Trying to get video info
+2024-08-07 15:37:38,828 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:38,829 - INFO - Processing link 73/284: https://www.youtube.com/watch?v=DBfi-85VDG4
+2024-08-07 15:37:38,829 - INFO - Trying to get video info
+2024-08-07 15:37:40,693 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:40,693 - INFO - Processing link 74/284: https://www.youtube.com/watch?v=1O6AroLRq2k
+2024-08-07 15:37:40,694 - INFO - Trying to get video info
+2024-08-07 15:37:42,279 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:42,279 - INFO - Processing link 75/284: https://www.youtube.com/watch?v=ApoaiSaY3xA
+2024-08-07 15:37:42,279 - INFO - Trying to get video info
+2024-08-07 15:37:43,828 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:43,829 - INFO - Processing link 76/284: https://www.youtube.com/watch?v=kLY112sxoAE
+2024-08-07 15:37:43,829 - INFO - Trying to get video info
+2024-08-07 15:37:45,314 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:45,314 - INFO - Processing link 77/284: https://www.youtube.com/watch?v=dEt8cM-XMCE
+2024-08-07 15:37:45,314 - INFO - Trying to get video info
+2024-08-07 15:37:46,871 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:46,872 - INFO - Processing link 78/284: https://www.youtube.com/watch?v=50vK6Wo9vRI
+2024-08-07 15:37:46,872 - INFO - Trying to get video info
+2024-08-07 15:37:48,570 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:48,570 - INFO - Processing link 79/284: https://www.youtube.com/watch?v=ckeoXK0Pync
+2024-08-07 15:37:48,570 - INFO - Trying to get video info
+2024-08-07 15:37:50,026 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:50,027 - INFO - Processing link 80/284: https://www.youtube.com/watch?v=6hxvlBqsSD4
+2024-08-07 15:37:50,027 - INFO - Trying to get video info
+2024-08-07 15:37:51,973 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:51,974 - INFO - Processing link 81/284: https://www.youtube.com/watch?v=IDLXtnbCI-A
+2024-08-07 15:37:51,974 - INFO - Trying to get video info
+2024-08-07 15:37:53,749 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:53,749 - INFO - Processing link 82/284: https://www.youtube.com/watch?v=Ven4V1C9Ejo
+2024-08-07 15:37:53,750 - INFO - Trying to get video info
+2024-08-07 15:37:55,398 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:55,398 - INFO - Processing link 83/284: https://www.youtube.com/watch?v=2lQ9oWZH6Nc
+2024-08-07 15:37:55,398 - INFO - Trying to get video info
+2024-08-07 15:37:56,781 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:56,782 - INFO - Processing link 84/284: https://www.youtube.com/watch?v=1739190KGpM
+2024-08-07 15:37:56,782 - INFO - Trying to get video info
+2024-08-07 15:37:58,322 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:58,322 - INFO - Processing link 85/284: https://www.youtube.com/watch?v=MB6rlsYRzqw
+2024-08-07 15:37:58,322 - INFO - Trying to get video info
+2024-08-07 15:37:59,774 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:37:59,774 - INFO - Processing link 86/284: https://www.youtube.com/watch?v=ExWBQQKaTpQ
+2024-08-07 15:37:59,774 - INFO - Trying to get video info
+2024-08-07 15:38:01,395 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:01,396 - INFO - Processing link 87/284: https://www.youtube.com/watch?v=Xp4xdCiToYU
+2024-08-07 15:38:01,396 - INFO - Trying to get video info
+2024-08-07 15:38:02,942 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:02,942 - INFO - Processing link 88/284: https://www.youtube.com/watch?v=Vpb5_gGgSD0
+2024-08-07 15:38:02,943 - INFO - Trying to get video info
+2024-08-07 15:38:04,517 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:04,517 - INFO - Processing link 89/284: https://www.youtube.com/watch?v=eQfdfpj-n4U
+2024-08-07 15:38:04,517 - INFO - Trying to get video info
+2024-08-07 15:38:06,007 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:06,007 - INFO - Processing link 90/284: https://www.youtube.com/watch?v=wBhU9fEzb00
+2024-08-07 15:38:06,008 - INFO - Trying to get video info
+2024-08-07 15:38:07,367 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:07,368 - INFO - Processing link 91/284: https://www.youtube.com/watch?v=4PXtPdva7eQ
+2024-08-07 15:38:07,368 - INFO - Trying to get video info
+2024-08-07 15:38:08,831 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:08,831 - INFO - Processing link 92/284: https://www.youtube.com/watch?v=rT2lAT8PjTE
+2024-08-07 15:38:08,832 - INFO - Trying to get video info
+2024-08-07 15:38:10,196 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:10,196 - INFO - Processing link 93/284: https://www.youtube.com/watch?v=NH3TAIrCI70
+2024-08-07 15:38:10,196 - INFO - Trying to get video info
+2024-08-07 15:38:11,566 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:11,566 - INFO - Processing link 94/284: https://www.youtube.com/watch?v=zx3cK_osyXI
+2024-08-07 15:38:11,567 - INFO - Trying to get video info
+2024-08-07 15:38:12,970 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:12,970 - INFO - Processing link 95/284: https://www.youtube.com/watch?v=JeqHjHkGG-o
+2024-08-07 15:38:12,970 - INFO - Trying to get video info
+2024-08-07 15:38:14,404 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:14,404 - INFO - Processing link 96/284: https://www.youtube.com/watch?v=A-ikwjg5e9g
+2024-08-07 15:38:14,404 - INFO - Trying to get video info
+2024-08-07 15:38:15,759 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:15,759 - INFO - Processing link 97/284: https://www.youtube.com/watch?v=kfEZxEHCSrg
+2024-08-07 15:38:15,759 - INFO - Trying to get video info
+2024-08-07 15:38:17,156 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:17,156 - INFO - Processing link 98/284: https://www.youtube.com/watch?v=5PDNa3UaSrs
+2024-08-07 15:38:17,156 - INFO - Trying to get video info
+2024-08-07 15:38:18,497 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:18,498 - INFO - Processing link 99/284: https://www.youtube.com/watch?v=CHWEdSqpMf0
+2024-08-07 15:38:18,498 - INFO - Trying to get video info
+2024-08-07 15:38:19,925 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:19,925 - INFO - Processing link 100/284: https://www.youtube.com/watch?v=lNMu81rT4B8
+2024-08-07 15:38:19,925 - INFO - Trying to get video info
+2024-08-07 15:38:21,471 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:21,471 - INFO - Processing link 101/284: https://www.youtube.com/watch?v=PDUhAJhUSog
+2024-08-07 15:38:21,472 - INFO - Trying to get video info
+2024-08-07 15:38:22,922 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:22,923 - INFO - Processing link 102/284: https://www.youtube.com/watch?v=aAIv6ORBFpc
+2024-08-07 15:38:22,923 - INFO - Trying to get video info
+2024-08-07 15:38:24,812 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:24,812 - INFO - Processing link 103/284: https://www.youtube.com/watch?v=rl9GKUtvXvI
+2024-08-07 15:38:24,812 - INFO - Trying to get video info
+2024-08-07 15:38:26,253 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:26,253 - INFO - Processing link 104/284: https://www.youtube.com/watch?v=7p_L_K9XopU
+2024-08-07 15:38:26,253 - INFO - Trying to get video info
+2024-08-07 15:38:27,717 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:27,717 - INFO - Processing link 105/284: https://www.youtube.com/watch?v=eWP_msIvHgI
+2024-08-07 15:38:27,717 - INFO - Trying to get video info
+2024-08-07 15:38:29,135 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:29,135 - INFO - Processing link 106/284: https://www.youtube.com/watch?v=NApkbdbbCBo
+2024-08-07 15:38:29,135 - INFO - Trying to get video info
+2024-08-07 15:38:30,693 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:30,693 - INFO - Processing link 107/284: https://www.youtube.com/watch?v=n4O39YRFq-0
+2024-08-07 15:38:30,693 - INFO - Trying to get video info
+2024-08-07 15:38:32,329 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:32,329 - INFO - Processing link 108/284: https://www.youtube.com/watch?v=1Z2u8eALSks
+2024-08-07 15:38:32,329 - INFO - Trying to get video info
+2024-08-07 15:38:33,931 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:33,931 - INFO - Processing link 109/284: https://www.youtube.com/watch?v=jOPz_yOagWs
+2024-08-07 15:38:33,932 - INFO - Trying to get video info
+2024-08-07 15:38:35,383 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:35,384 - INFO - Processing link 110/284: https://www.youtube.com/watch?v=7yW5cGe1u7M
+2024-08-07 15:38:35,384 - INFO - Trying to get video info
+2024-08-07 15:38:36,926 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:36,926 - INFO - Processing link 111/284: https://www.youtube.com/watch?v=TVATyLUvHy4
+2024-08-07 15:38:36,926 - INFO - Trying to get video info
+2024-08-07 15:38:38,331 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:38,331 - INFO - Processing link 112/284: https://www.youtube.com/watch?v=PJ6J3-j5xiA
+2024-08-07 15:38:38,331 - INFO - Trying to get video info
+2024-08-07 15:38:39,911 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:39,911 - INFO - Processing link 113/284: https://www.youtube.com/watch?v=HJMRtmUaadA
+2024-08-07 15:38:39,912 - INFO - Trying to get video info
+2024-08-07 15:38:41,434 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:41,434 - INFO - Processing link 114/284: https://www.youtube.com/watch?v=u2C5_7B9Heo
+2024-08-07 15:38:41,434 - INFO - Trying to get video info
+2024-08-07 15:38:42,678 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:42,679 - INFO - Processing link 115/284: https://www.youtube.com/watch?v=zqTASUFUjQc
+2024-08-07 15:38:42,683 - INFO - Trying to get video info
+2024-08-07 15:38:44,094 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:44,094 - INFO - Processing link 116/284: https://www.youtube.com/watch?v=7FJuzz9hEC8
+2024-08-07 15:38:44,094 - INFO - Trying to get video info
+2024-08-07 15:38:45,488 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:45,488 - INFO - Processing link 117/284: https://www.youtube.com/watch?v=8KQFQmPgeSY
+2024-08-07 15:38:45,488 - INFO - Trying to get video info
+2024-08-07 15:38:46,962 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:46,962 - INFO - Processing link 118/284: https://www.youtube.com/watch?v=j7imz93-OLA
+2024-08-07 15:38:46,962 - INFO - Trying to get video info
+2024-08-07 15:38:48,498 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:48,498 - INFO - Processing link 119/284: https://www.youtube.com/watch?v=dAqqnwZdwqo
+2024-08-07 15:38:48,498 - INFO - Trying to get video info
+2024-08-07 15:38:49,914 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:49,915 - INFO - Processing link 120/284: https://www.youtube.com/watch?v=wHR8pMCGPDg
+2024-08-07 15:38:49,915 - INFO - Trying to get video info
+2024-08-07 15:38:51,408 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:51,409 - INFO - Processing link 121/284: https://www.youtube.com/watch?v=SOSCp500zeQ
+2024-08-07 15:38:51,409 - INFO - Trying to get video info
+2024-08-07 15:38:52,907 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:52,907 - INFO - Processing link 122/284: https://www.youtube.com/watch?v=ZaX1_SQHpE0
+2024-08-07 15:38:52,907 - INFO - Trying to get video info
+2024-08-07 15:38:54,339 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:54,340 - INFO - Processing link 123/284: https://www.youtube.com/watch?v=ToK40Hm70jg
+2024-08-07 15:38:54,340 - INFO - Trying to get video info
+2024-08-07 15:38:55,765 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:55,765 - INFO - Processing link 124/284: https://www.youtube.com/watch?v=3MiAA9Lu504
+2024-08-07 15:38:55,766 - INFO - Trying to get video info
+2024-08-07 15:38:57,142 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:57,143 - INFO - Processing link 125/284: https://www.youtube.com/watch?v=5bkgjUcTPro
+2024-08-07 15:38:57,143 - INFO - Trying to get video info
+2024-08-07 15:38:58,522 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:58,523 - INFO - Processing link 126/284: https://www.youtube.com/watch?v=tB-LZCYuu1U
+2024-08-07 15:38:58,523 - INFO - Trying to get video info
+2024-08-07 15:38:59,937 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:38:59,938 - INFO - Processing link 127/284: https://www.youtube.com/watch?v=homs5aaNGcI
+2024-08-07 15:38:59,938 - INFO - Trying to get video info
+2024-08-07 15:39:01,436 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:01,436 - INFO - Processing link 128/284: https://www.youtube.com/watch?v=ouPhuYQvGNY
+2024-08-07 15:39:01,436 - INFO - Trying to get video info
+2024-08-07 15:39:03,110 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:03,110 - INFO - Processing link 129/284: https://www.youtube.com/watch?v=TdN6D5OJz2w
+2024-08-07 15:39:03,110 - INFO - Trying to get video info
+2024-08-07 15:39:04,497 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:04,497 - INFO - Processing link 130/284: https://www.youtube.com/watch?v=xOHuzgmIhHI
+2024-08-07 15:39:04,498 - INFO - Trying to get video info
+2024-08-07 15:39:06,010 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:06,010 - INFO - Processing link 131/284: https://www.youtube.com/watch?v=6r07ae35elE
+2024-08-07 15:39:06,011 - INFO - Trying to get video info
+2024-08-07 15:39:07,462 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:07,463 - INFO - Processing link 132/284: https://www.youtube.com/watch?v=xeHK4WAhkYk
+2024-08-07 15:39:07,463 - INFO - Trying to get video info
+2024-08-07 15:39:08,786 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:08,786 - INFO - Processing link 133/284: https://www.youtube.com/watch?v=Ut7WuqFhaTE
+2024-08-07 15:39:08,786 - INFO - Trying to get video info
+2024-08-07 15:39:10,172 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:10,172 - INFO - Processing link 134/284: https://www.youtube.com/watch?v=K6GJMJNk9Zo
+2024-08-07 15:39:10,172 - INFO - Trying to get video info
+2024-08-07 15:39:11,669 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:11,669 - INFO - Processing link 135/284: https://www.youtube.com/watch?v=_It6HH70tJE
+2024-08-07 15:39:11,670 - INFO - Trying to get video info
+2024-08-07 15:39:13,083 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:13,083 - INFO - Processing link 136/284: https://www.youtube.com/watch?v=RD9wI3xj0Oo
+2024-08-07 15:39:13,083 - INFO - Trying to get video info
+2024-08-07 15:39:14,531 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:14,531 - INFO - Processing link 137/284: https://www.youtube.com/watch?v=TjKZTZ_in9o
+2024-08-07 15:39:14,531 - INFO - Trying to get video info
+2024-08-07 15:39:15,936 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:15,937 - INFO - Processing link 138/284: https://www.youtube.com/watch?v=LGafF_eB-y8
+2024-08-07 15:39:15,937 - INFO - Trying to get video info
+2024-08-07 15:39:17,577 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:17,577 - INFO - Processing link 139/284: https://www.youtube.com/watch?v=f3A3FpBMn1c
+2024-08-07 15:39:17,577 - INFO - Trying to get video info
+2024-08-07 15:39:18,923 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:18,923 - INFO - Processing link 140/284: https://www.youtube.com/watch?v=OaqEX-OVDt0
+2024-08-07 15:39:18,923 - INFO - Trying to get video info
+2024-08-07 15:39:20,454 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:20,454 - INFO - Processing link 141/284: https://www.youtube.com/watch?v=y7-_oLccpTw
+2024-08-07 15:39:20,455 - INFO - Trying to get video info
+2024-08-07 15:39:21,833 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:21,834 - INFO - Processing link 142/284: https://www.youtube.com/watch?v=8G3ZHYtyDqc
+2024-08-07 15:39:21,834 - INFO - Trying to get video info
+2024-08-07 15:39:23,429 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:23,429 - INFO - Processing link 143/284: https://www.youtube.com/watch?v=wcjvv2Plk3s
+2024-08-07 15:39:23,429 - INFO - Trying to get video info
+2024-08-07 15:39:24,916 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:24,916 - INFO - Processing link 144/284: https://www.youtube.com/watch?v=-MPlf_Zus3U
+2024-08-07 15:39:24,916 - INFO - Trying to get video info
+2024-08-07 15:39:26,394 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:26,394 - INFO - Processing link 145/284: https://www.youtube.com/watch?v=nk1-NcrjlXg
+2024-08-07 15:39:26,395 - INFO - Trying to get video info
+2024-08-07 15:39:28,028 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:28,028 - INFO - Processing link 146/284: https://www.youtube.com/watch?v=xuzdNX32ows
+2024-08-07 15:39:28,028 - INFO - Trying to get video info
+2024-08-07 15:39:29,439 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:29,439 - INFO - Processing link 147/284: https://www.youtube.com/watch?v=6GkcPM_klSs
+2024-08-07 15:39:29,439 - INFO - Trying to get video info
+2024-08-07 15:39:30,921 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:30,921 - INFO - Processing link 148/284: https://www.youtube.com/watch?v=KmKBlaAAxNo
+2024-08-07 15:39:30,921 - INFO - Trying to get video info
+2024-08-07 15:39:32,329 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:32,330 - INFO - Processing link 149/284: https://www.youtube.com/watch?v=36ctMcxCv78
+2024-08-07 15:39:32,330 - INFO - Trying to get video info
+2024-08-07 15:39:33,765 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:33,766 - INFO - Processing link 150/284: https://www.youtube.com/watch?v=XA3eWFmRmxk
+2024-08-07 15:39:33,766 - INFO - Trying to get video info
+2024-08-07 15:39:35,246 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:35,247 - INFO - Processing link 151/284: https://www.youtube.com/watch?v=EAsJxVj9Phc
+2024-08-07 15:39:35,247 - INFO - Trying to get video info
+2024-08-07 15:39:36,668 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:36,669 - INFO - Processing link 152/284: https://www.youtube.com/watch?v=fKC60aY9B0s
+2024-08-07 15:39:36,669 - INFO - Trying to get video info
+2024-08-07 15:39:38,059 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:38,059 - INFO - Processing link 153/284: https://www.youtube.com/watch?v=QKNTkAeAYGY
+2024-08-07 15:39:38,060 - INFO - Trying to get video info
+2024-08-07 15:39:39,614 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:39,614 - INFO - Processing link 154/284: https://www.youtube.com/watch?v=9eZJopaIa3g
+2024-08-07 15:39:39,615 - INFO - Trying to get video info
+2024-08-07 15:39:41,049 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:41,049 - INFO - Processing link 155/284: https://www.youtube.com/watch?v=KajX-MlvO6o
+2024-08-07 15:39:41,049 - INFO - Trying to get video info
+2024-08-07 15:39:42,745 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:42,745 - INFO - Processing link 156/284: https://www.youtube.com/watch?v=FPrTjYOCUjU
+2024-08-07 15:39:42,749 - INFO - Trying to get video info
+2024-08-07 15:39:44,513 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:44,514 - INFO - Processing link 157/284: https://www.youtube.com/watch?v=ftczWG7Qj70
+2024-08-07 15:39:44,514 - INFO - Trying to get video info
+2024-08-07 15:39:46,042 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:46,042 - INFO - Processing link 158/284: https://www.youtube.com/watch?v=tILd7fw33fA
+2024-08-07 15:39:46,042 - INFO - Trying to get video info
+2024-08-07 15:39:47,569 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:47,569 - INFO - Processing link 159/284: https://www.youtube.com/watch?v=bf_oIL7w_Zo
+2024-08-07 15:39:47,569 - INFO - Trying to get video info
+2024-08-07 15:39:49,226 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:49,227 - INFO - Processing link 160/284: https://www.youtube.com/watch?v=0LQ8hlBWvxo
+2024-08-07 15:39:49,227 - INFO - Trying to get video info
+2024-08-07 15:39:50,871 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:50,872 - INFO - Processing link 161/284: https://www.youtube.com/watch?v=0tPQ_BaeATw
+2024-08-07 15:39:50,872 - INFO - Trying to get video info
+2024-08-07 15:39:52,501 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:52,501 - INFO - Processing link 162/284: https://www.youtube.com/watch?v=jJqEnjgeox4
+2024-08-07 15:39:52,501 - INFO - Trying to get video info
+2024-08-07 15:39:54,032 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:54,032 - INFO - Processing link 163/284: https://www.youtube.com/watch?v=abu-RMijxrc
+2024-08-07 15:39:54,032 - INFO - Trying to get video info
+2024-08-07 15:39:55,479 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:55,479 - INFO - Processing link 164/284: https://www.youtube.com/watch?v=gdeQ6vwii0U
+2024-08-07 15:39:55,479 - INFO - Trying to get video info
+2024-08-07 15:39:57,015 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:57,015 - INFO - Processing link 165/284: https://www.youtube.com/watch?v=PLsS8SgSU0o
+2024-08-07 15:39:57,015 - INFO - Trying to get video info
+2024-08-07 15:39:58,620 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:39:58,620 - INFO - Processing link 166/284: https://www.youtube.com/watch?v=W0nPVrWWs_g
+2024-08-07 15:39:58,620 - INFO - Trying to get video info
+2024-08-07 15:40:00,056 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:00,056 - INFO - Processing link 167/284: https://www.youtube.com/watch?v=Mw75vUk0S4c
+2024-08-07 15:40:00,056 - INFO - Trying to get video info
+2024-08-07 15:40:01,496 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:01,497 - INFO - Processing link 168/284: https://www.youtube.com/watch?v=rNxfF271Fh8
+2024-08-07 15:40:01,497 - INFO - Trying to get video info
+2024-08-07 15:40:03,083 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:03,084 - INFO - Processing link 169/284: https://www.youtube.com/watch?v=FYxekdifr2Q
+2024-08-07 15:40:03,084 - INFO - Trying to get video info
+2024-08-07 15:40:04,614 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:04,614 - INFO - Processing link 170/284: https://www.youtube.com/watch?v=I0QXgz_Po-Y
+2024-08-07 15:40:04,615 - INFO - Trying to get video info
+2024-08-07 15:40:06,115 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:06,115 - INFO - Processing link 171/284: https://www.youtube.com/watch?v=O-jfhzeFHF8
+2024-08-07 15:40:06,116 - INFO - Trying to get video info
+2024-08-07 15:40:07,678 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:07,678 - INFO - Processing link 172/284: https://www.youtube.com/watch?v=kpuYoQU9nbo
+2024-08-07 15:40:07,679 - INFO - Trying to get video info
+2024-08-07 15:40:09,130 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:09,130 - INFO - Processing link 173/284: https://www.youtube.com/watch?v=V9dWyMfKbYw
+2024-08-07 15:40:09,131 - INFO - Trying to get video info
+2024-08-07 15:40:10,649 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:10,650 - INFO - Processing link 174/284: https://www.youtube.com/watch?v=FtDYMM9C6GY
+2024-08-07 15:40:10,650 - INFO - Trying to get video info
+2024-08-07 15:40:12,040 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:12,040 - INFO - Processing link 175/284: https://www.youtube.com/watch?v=eUqA3NLxZeg
+2024-08-07 15:40:12,041 - INFO - Trying to get video info
+2024-08-07 15:40:13,569 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:13,570 - INFO - Processing link 176/284: https://www.youtube.com/watch?v=Fil7vaMCAZs
+2024-08-07 15:40:13,570 - INFO - Trying to get video info
+2024-08-07 15:40:15,170 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:15,170 - INFO - Processing link 177/284: https://www.youtube.com/watch?v=YizltFRfYeM
+2024-08-07 15:40:15,171 - INFO - Trying to get video info
+2024-08-07 15:40:17,026 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:17,027 - INFO - Processing link 178/284: https://www.youtube.com/watch?v=0Fd9LGJ_4c8
+2024-08-07 15:40:17,027 - INFO - Trying to get video info
+2024-08-07 15:40:18,413 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:18,413 - INFO - Processing link 179/284: https://www.youtube.com/watch?v=IkjxlWuxUHM
+2024-08-07 15:40:18,413 - INFO - Trying to get video info
+2024-08-07 15:40:19,921 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:19,921 - INFO - Processing link 180/284: https://www.youtube.com/watch?v=uaZvXtLQ9e4
+2024-08-07 15:40:19,921 - INFO - Trying to get video info
+2024-08-07 15:40:21,477 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:21,477 - INFO - Processing link 181/284: https://www.youtube.com/watch?v=1Ntm0bi7aAM
+2024-08-07 15:40:21,477 - INFO - Trying to get video info
+2024-08-07 15:40:23,029 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:23,029 - INFO - Processing link 182/284: https://www.youtube.com/watch?v=JEMGOpKIMqE
+2024-08-07 15:40:23,029 - INFO - Trying to get video info
+2024-08-07 15:40:24,443 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:24,443 - INFO - Processing link 183/284: https://www.youtube.com/watch?v=mKGgDrsNou8
+2024-08-07 15:40:24,443 - INFO - Trying to get video info
+2024-08-07 15:40:25,927 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:25,927 - INFO - Processing link 184/284: https://www.youtube.com/watch?v=BPGfIDNz4Gk
+2024-08-07 15:40:25,927 - INFO - Trying to get video info
+2024-08-07 15:40:27,239 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:27,239 - INFO - Processing link 185/284: https://www.youtube.com/watch?v=VnlAxhD_B6k
+2024-08-07 15:40:27,239 - INFO - Trying to get video info
+2024-08-07 15:40:28,754 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:28,755 - INFO - Processing link 186/284: https://www.youtube.com/watch?v=bCoMn-bGq0c
+2024-08-07 15:40:28,755 - INFO - Trying to get video info
+2024-08-07 15:40:30,116 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:30,117 - INFO - Processing link 187/284: https://www.youtube.com/watch?v=Vw0NV19qfqc
+2024-08-07 15:40:30,117 - INFO - Trying to get video info
+2024-08-07 15:40:31,513 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:31,514 - INFO - Processing link 188/284: https://www.youtube.com/watch?v=x20og0JWtnE
+2024-08-07 15:40:31,514 - INFO - Trying to get video info
+2024-08-07 15:40:32,924 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:32,924 - INFO - Processing link 189/284: https://www.youtube.com/watch?v=Bz2aICpLW-E
+2024-08-07 15:40:32,925 - INFO - Trying to get video info
+2024-08-07 15:40:34,199 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:34,199 - INFO - Processing link 190/284: https://www.youtube.com/watch?v=Px4BGPD-ZDo
+2024-08-07 15:40:34,199 - INFO - Trying to get video info
+2024-08-07 15:40:35,543 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:35,544 - INFO - Processing link 191/284: https://www.youtube.com/watch?v=Rkm9AUUlW7o
+2024-08-07 15:40:35,544 - INFO - Trying to get video info
+2024-08-07 15:40:37,020 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:37,021 - INFO - Processing link 192/284: https://www.youtube.com/watch?v=ImjBWceaSpc
+2024-08-07 15:40:37,021 - INFO - Trying to get video info
+2024-08-07 15:40:39,045 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:39,045 - INFO - Processing link 193/284: https://www.youtube.com/watch?v=jYkWof_ZCJk
+2024-08-07 15:40:39,045 - INFO - Trying to get video info
+2024-08-07 15:40:40,419 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:40,419 - INFO - Processing link 194/284: https://www.youtube.com/watch?v=TqqEom755jY
+2024-08-07 15:40:40,420 - INFO - Trying to get video info
+2024-08-07 15:40:41,898 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:41,899 - INFO - Processing link 195/284: https://www.youtube.com/watch?v=04cWZRmLKTY
+2024-08-07 15:40:41,899 - INFO - Trying to get video info
+2024-08-07 15:40:43,190 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:43,190 - INFO - Processing link 196/284: https://www.youtube.com/watch?v=mBjNjR5DshY
+2024-08-07 15:40:43,190 - INFO - Trying to get video info
+2024-08-07 15:40:44,648 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:44,649 - INFO - Processing link 197/284: https://www.youtube.com/watch?v=BNnRqmL4USI
+2024-08-07 15:40:44,649 - INFO - Trying to get video info
+2024-08-07 15:40:46,181 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:46,182 - INFO - Processing link 198/284: https://www.youtube.com/watch?v=OIia331JIS4
+2024-08-07 15:40:46,182 - INFO - Trying to get video info
+2024-08-07 15:40:47,569 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:47,569 - INFO - Processing link 199/284: https://www.youtube.com/watch?v=iAL-bXQi-yc
+2024-08-07 15:40:47,569 - INFO - Trying to get video info
+2024-08-07 15:40:49,039 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:49,039 - INFO - Processing link 200/284: https://www.youtube.com/watch?v=XWSTVNCP8Ng
+2024-08-07 15:40:49,039 - INFO - Trying to get video info
+2024-08-07 15:40:50,461 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:50,461 - INFO - Processing link 201/284: https://www.youtube.com/watch?v=kdKbogku-j0
+2024-08-07 15:40:50,461 - INFO - Trying to get video info
+2024-08-07 15:40:52,000 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:52,001 - INFO - Processing link 202/284: https://www.youtube.com/watch?v=l1epkqu8njM
+2024-08-07 15:40:52,001 - INFO - Trying to get video info
+2024-08-07 15:40:53,367 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:53,367 - INFO - Processing link 203/284: https://www.youtube.com/watch?v=tLpmq5kTpi8
+2024-08-07 15:40:53,367 - INFO - Trying to get video info
+2024-08-07 15:40:54,761 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:54,762 - INFO - Processing link 204/284: https://www.youtube.com/watch?v=twu7k_zkb0Q
+2024-08-07 15:40:54,762 - INFO - Trying to get video info
+2024-08-07 15:40:56,290 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:56,290 - INFO - Processing link 205/284: https://www.youtube.com/watch?v=AozZi4UhrKM
+2024-08-07 15:40:56,290 - INFO - Trying to get video info
+2024-08-07 15:40:57,827 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:57,827 - INFO - Processing link 206/284: https://www.youtube.com/watch?v=_v2KR75TxFo
+2024-08-07 15:40:57,827 - INFO - Trying to get video info
+2024-08-07 15:40:59,351 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:40:59,351 - INFO - Processing link 207/284: https://www.youtube.com/watch?v=4cvHCmRE_mk
+2024-08-07 15:40:59,351 - INFO - Trying to get video info
+2024-08-07 15:41:00,906 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:00,907 - INFO - Processing link 208/284: https://www.youtube.com/watch?v=hFrGuPWHrxE
+2024-08-07 15:41:00,907 - INFO - Trying to get video info
+2024-08-07 15:41:02,448 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:02,448 - INFO - Processing link 209/284: https://www.youtube.com/watch?v=09bCzbd1u54
+2024-08-07 15:41:02,448 - INFO - Trying to get video info
+2024-08-07 15:41:03,926 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:03,927 - INFO - Processing link 210/284: https://www.youtube.com/watch?v=5FhAs-ZONDA
+2024-08-07 15:41:03,927 - INFO - Trying to get video info
+2024-08-07 15:41:05,301 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:05,302 - INFO - Processing link 211/284: https://www.youtube.com/watch?v=Yhc6vqLUHVk
+2024-08-07 15:41:05,302 - INFO - Trying to get video info
+2024-08-07 15:41:06,755 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:06,755 - INFO - Processing link 212/284: https://www.youtube.com/watch?v=kV7NFMJlmEc
+2024-08-07 15:41:06,755 - INFO - Trying to get video info
+2024-08-07 15:41:08,422 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:08,423 - INFO - Processing link 213/284: https://www.youtube.com/watch?v=tM0Iq0KM8Sc
+2024-08-07 15:41:08,423 - INFO - Trying to get video info
+2024-08-07 15:41:09,935 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:09,936 - INFO - Processing link 214/284: https://www.youtube.com/watch?v=ZJx28IzXttk
+2024-08-07 15:41:09,936 - INFO - Trying to get video info
+2024-08-07 15:41:11,455 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:11,455 - INFO - Processing link 215/284: https://www.youtube.com/watch?v=BI25eyUBWeA
+2024-08-07 15:41:11,455 - INFO - Trying to get video info
+2024-08-07 15:41:12,994 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:12,994 - INFO - Processing link 216/284: https://www.youtube.com/watch?v=fm7FoZkRrdk
+2024-08-07 15:41:12,994 - INFO - Trying to get video info
+2024-08-07 15:41:14,620 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:14,621 - INFO - Processing link 217/284: https://www.youtube.com/watch?v=pKH-U-CHeYc
+2024-08-07 15:41:14,621 - INFO - Trying to get video info
+2024-08-07 15:41:16,039 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:16,040 - INFO - Processing link 218/284: https://www.youtube.com/watch?v=GOHrq07F3ks
+2024-08-07 15:41:16,040 - INFO - Trying to get video info
+2024-08-07 15:41:17,499 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:17,499 - INFO - Processing link 219/284: https://www.youtube.com/watch?v=Ii26RNBic3M
+2024-08-07 15:41:17,499 - INFO - Trying to get video info
+2024-08-07 15:41:19,034 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:19,035 - INFO - Processing link 220/284: https://www.youtube.com/watch?v=gla5v3rPUYk
+2024-08-07 15:41:19,035 - INFO - Trying to get video info
+2024-08-07 15:41:20,362 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:20,362 - INFO - Processing link 221/284: https://www.youtube.com/watch?v=ODGPpijL224
+2024-08-07 15:41:20,362 - INFO - Trying to get video info
+2024-08-07 15:41:21,814 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:21,815 - INFO - Processing link 222/284: https://www.youtube.com/watch?v=5q4wnAot5fA
+2024-08-07 15:41:21,815 - INFO - Trying to get video info
+2024-08-07 15:41:23,230 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:23,230 - INFO - Processing link 223/284: https://www.youtube.com/watch?v=NzwdxGJLVXY
+2024-08-07 15:41:23,230 - INFO - Trying to get video info
+2024-08-07 15:41:24,728 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:24,728 - INFO - Processing link 224/284: https://www.youtube.com/watch?v=XCW1r86c1yM
+2024-08-07 15:41:24,728 - INFO - Trying to get video info
+2024-08-07 15:41:26,191 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:26,191 - INFO - Processing link 225/284: https://www.youtube.com/watch?v=6qOPaYFbzIc
+2024-08-07 15:41:26,191 - INFO - Trying to get video info
+2024-08-07 15:41:27,734 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:27,735 - INFO - Processing link 226/284: https://www.youtube.com/watch?v=AttxCaxNs4Q
+2024-08-07 15:41:27,735 - INFO - Trying to get video info
+2024-08-07 15:41:29,183 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:29,184 - INFO - Processing link 227/284: https://www.youtube.com/watch?v=UefxT1X592c
+2024-08-07 15:41:29,184 - INFO - Trying to get video info
+2024-08-07 15:41:30,697 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:30,697 - INFO - Processing link 228/284: https://www.youtube.com/watch?v=ETKOUYDNZ6s
+2024-08-07 15:41:30,698 - INFO - Trying to get video info
+2024-08-07 15:41:32,151 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:32,151 - INFO - Processing link 229/284: https://www.youtube.com/watch?v=y-Pn3yJUntA
+2024-08-07 15:41:32,151 - INFO - Trying to get video info
+2024-08-07 15:41:33,806 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:33,807 - INFO - Processing link 230/284: https://www.youtube.com/watch?v=EToqxzTO3h0
+2024-08-07 15:41:33,807 - INFO - Trying to get video info
+2024-08-07 15:41:35,623 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:35,624 - INFO - Processing link 231/284: https://www.youtube.com/watch?v=wEM9cx1Qp5o
+2024-08-07 15:41:35,624 - INFO - Trying to get video info
+2024-08-07 15:41:37,579 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:37,579 - INFO - Processing link 232/284: https://www.youtube.com/watch?v=VEkTfzWL4W0
+2024-08-07 15:41:37,580 - INFO - Trying to get video info
+2024-08-07 15:41:39,083 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:39,083 - INFO - Processing link 233/284: https://www.youtube.com/watch?v=3Q1k2QdtqAQ
+2024-08-07 15:41:39,084 - INFO - Trying to get video info
+2024-08-07 15:41:40,638 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:40,639 - INFO - Processing link 234/284: https://www.youtube.com/watch?v=bUlf0UibEsY
+2024-08-07 15:41:40,639 - INFO - Trying to get video info
+2024-08-07 15:41:42,063 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:42,063 - INFO - Processing link 235/284: https://www.youtube.com/watch?v=aRXvfZVF8gs
+2024-08-07 15:41:42,063 - INFO - Trying to get video info
+2024-08-07 15:41:43,628 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:43,628 - INFO - Processing link 236/284: https://www.youtube.com/watch?v=bbb0oNlmmNU
+2024-08-07 15:41:43,628 - INFO - Trying to get video info
+2024-08-07 15:41:45,150 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:45,150 - INFO - Processing link 237/284: https://www.youtube.com/watch?v=yqkujAIUCVY
+2024-08-07 15:41:45,151 - INFO - Trying to get video info
+2024-08-07 15:41:46,710 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:46,711 - INFO - Processing link 238/284: https://www.youtube.com/watch?v=OMJiKCMhpGQ
+2024-08-07 15:41:46,711 - INFO - Trying to get video info
+2024-08-07 15:41:48,325 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:48,325 - INFO - Processing link 239/284: https://www.youtube.com/watch?v=m_qBs6VVb5k
+2024-08-07 15:41:48,325 - INFO - Trying to get video info
+2024-08-07 15:41:49,810 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:49,811 - INFO - Processing link 240/284: https://www.youtube.com/watch?v=t3AOuHtpmVI
+2024-08-07 15:41:49,811 - INFO - Trying to get video info
+2024-08-07 15:41:51,904 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:51,904 - INFO - Processing link 241/284: https://www.youtube.com/watch?v=YCvqF9O1Sg8
+2024-08-07 15:41:51,904 - INFO - Trying to get video info
+2024-08-07 15:41:53,237 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:53,238 - INFO - Processing link 242/284: https://www.youtube.com/watch?v=H03zA0ZiQBI
+2024-08-07 15:41:53,238 - INFO - Trying to get video info
+2024-08-07 15:41:54,782 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:54,782 - INFO - Processing link 243/284: https://www.youtube.com/watch?v=67uBXfgobFI
+2024-08-07 15:41:54,782 - INFO - Trying to get video info
+2024-08-07 15:41:56,542 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:56,542 - INFO - Processing link 244/284: https://www.youtube.com/watch?v=HbIBxMT18Bo
+2024-08-07 15:41:56,542 - INFO - Trying to get video info
+2024-08-07 15:41:58,042 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:58,042 - INFO - Processing link 245/284: https://www.youtube.com/watch?v=BNU89PGi_rU
+2024-08-07 15:41:58,042 - INFO - Trying to get video info
+2024-08-07 15:41:59,596 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:41:59,596 - INFO - Processing link 246/284: https://www.youtube.com/watch?v=7tsw1GVu-Bg
+2024-08-07 15:41:59,596 - INFO - Trying to get video info
+2024-08-07 15:42:01,339 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:01,339 - INFO - Processing link 247/284: https://www.youtube.com/watch?v=FOb2vz4aXJE
+2024-08-07 15:42:01,339 - INFO - Trying to get video info
+2024-08-07 15:42:02,868 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:02,868 - INFO - Processing link 248/284: https://www.youtube.com/watch?v=LAU1zS66wQw
+2024-08-07 15:42:02,868 - INFO - Trying to get video info
+2024-08-07 15:42:04,244 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:04,244 - INFO - Processing link 249/284: https://www.youtube.com/watch?v=qosEDyLHsDo
+2024-08-07 15:42:04,244 - INFO - Trying to get video info
+2024-08-07 15:42:05,830 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:05,830 - INFO - Processing link 250/284: https://www.youtube.com/watch?v=rUiMYawTWmI
+2024-08-07 15:42:05,831 - INFO - Trying to get video info
+2024-08-07 15:42:07,468 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:07,468 - INFO - Processing link 251/284: https://www.youtube.com/watch?v=4eGZrlifKTo
+2024-08-07 15:42:07,468 - INFO - Trying to get video info
+2024-08-07 15:42:09,117 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:09,117 - INFO - Processing link 252/284: https://www.youtube.com/watch?v=r2E4C6dHSVU
+2024-08-07 15:42:09,117 - INFO - Trying to get video info
+2024-08-07 15:42:10,791 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:10,791 - INFO - Processing link 253/284: https://www.youtube.com/watch?v=cG_Wp3LU0yY
+2024-08-07 15:42:10,791 - INFO - Trying to get video info
+2024-08-07 15:42:12,297 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:12,298 - INFO - Processing link 254/284: https://www.youtube.com/watch?v=oBHbnLwZO9Y
+2024-08-07 15:42:12,298 - INFO - Trying to get video info
+2024-08-07 15:42:13,936 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:13,937 - INFO - Processing link 255/284: https://www.youtube.com/watch?v=L3zAY2JnTDM
+2024-08-07 15:42:13,937 - INFO - Trying to get video info
+2024-08-07 15:42:15,390 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:15,391 - INFO - Processing link 256/284: https://www.youtube.com/watch?v=TcRc2ND_UnA
+2024-08-07 15:42:15,391 - INFO - Trying to get video info
+2024-08-07 15:42:16,903 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:16,903 - INFO - Processing link 257/284: https://www.youtube.com/watch?v=xecHM_iuhcw
+2024-08-07 15:42:16,903 - INFO - Trying to get video info
+2024-08-07 15:42:18,637 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:18,637 - INFO - Processing link 258/284: https://www.youtube.com/watch?v=nR6cYOrj4wY
+2024-08-07 15:42:18,638 - INFO - Trying to get video info
+2024-08-07 15:42:20,497 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:20,497 - INFO - Processing link 259/284: https://www.youtube.com/watch?v=Kj9Fw-aFlkk
+2024-08-07 15:42:20,497 - INFO - Trying to get video info
+2024-08-07 15:42:22,033 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:22,033 - INFO - Processing link 260/284: https://www.youtube.com/watch?v=EyPDnLAVUO4
+2024-08-07 15:42:22,033 - INFO - Trying to get video info
+2024-08-07 15:42:23,957 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:23,957 - INFO - Processing link 261/284: https://www.youtube.com/watch?v=DIYhTZ6MMtY
+2024-08-07 15:42:23,958 - INFO - Trying to get video info
+2024-08-07 15:42:25,421 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:25,421 - INFO - Processing link 262/284: https://www.youtube.com/watch?v=zxcnKYC1pEI
+2024-08-07 15:42:25,421 - INFO - Trying to get video info
+2024-08-07 15:42:27,360 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:27,360 - INFO - Processing link 263/284: https://www.youtube.com/watch?v=75N0qk_u0wI
+2024-08-07 15:42:27,360 - INFO - Trying to get video info
+2024-08-07 15:42:28,996 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:28,996 - INFO - Processing link 264/284: https://www.youtube.com/watch?v=go49picjfgk
+2024-08-07 15:42:28,996 - INFO - Trying to get video info
+2024-08-07 15:42:30,524 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:30,524 - INFO - Processing link 265/284: https://www.youtube.com/watch?v=IJ_tIRYyiNQ
+2024-08-07 15:42:30,525 - INFO - Trying to get video info
+2024-08-07 15:42:32,270 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:32,270 - INFO - Processing link 266/284: https://www.youtube.com/watch?v=EEWFgRJ-Wg8
+2024-08-07 15:42:32,271 - INFO - Trying to get video info
+2024-08-07 15:42:33,896 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:33,896 - INFO - Processing link 267/284: https://www.youtube.com/watch?v=AN7Rrilw6ZU
+2024-08-07 15:42:33,896 - INFO - Trying to get video info
+2024-08-07 15:42:35,564 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:35,564 - INFO - Processing link 268/284: https://www.youtube.com/watch?v=FmiUCFZvT1A
+2024-08-07 15:42:35,565 - INFO - Trying to get video info
+2024-08-07 15:42:37,067 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:37,067 - INFO - Processing link 269/284: https://www.youtube.com/watch?v=N4g3xNbfrMM
+2024-08-07 15:42:37,067 - INFO - Trying to get video info
+2024-08-07 15:42:38,504 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:38,504 - INFO - Processing link 270/284: https://www.youtube.com/watch?v=4toVAUxZDJA
+2024-08-07 15:42:38,505 - INFO - Trying to get video info
+2024-08-07 15:42:40,176 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:40,176 - INFO - Processing link 271/284: https://www.youtube.com/watch?v=B4RXAvPFkzw
+2024-08-07 15:42:40,176 - INFO - Trying to get video info
+2024-08-07 15:42:41,610 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:41,610 - INFO - Processing link 272/284: https://www.youtube.com/watch?v=1QJKpxoKJNE
+2024-08-07 15:42:41,610 - INFO - Trying to get video info
+2024-08-07 15:42:43,007 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:43,007 - INFO - Processing link 273/284: https://www.youtube.com/watch?v=-WePbRfCWCU
+2024-08-07 15:42:43,007 - INFO - Trying to get video info
+2024-08-07 15:42:44,433 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:44,434 - INFO - Processing link 274/284: https://www.youtube.com/watch?v=6nZg6yKIat4
+2024-08-07 15:42:44,434 - INFO - Trying to get video info
+2024-08-07 15:42:45,842 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:45,842 - INFO - Processing link 275/284: https://www.youtube.com/watch?v=0YeOhJPoh9s
+2024-08-07 15:42:45,842 - INFO - Trying to get video info
+2024-08-07 15:42:50,388 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:50,389 - INFO - Processing link 276/284: https://www.youtube.com/watch?v=wPMPbtw3nLs
+2024-08-07 15:42:50,389 - INFO - Trying to get video info
+2024-08-07 15:42:51,900 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:51,900 - INFO - Processing link 277/284: https://www.youtube.com/watch?v=H5MrcMZdFkE
+2024-08-07 15:42:51,900 - INFO - Trying to get video info
+2024-08-07 15:42:53,559 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:53,559 - INFO - Processing link 278/284: https://www.youtube.com/watch?v=lz0SGXkTKy0
+2024-08-07 15:42:53,559 - INFO - Trying to get video info
+2024-08-07 15:42:55,173 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:55,173 - INFO - Processing link 279/284: https://www.youtube.com/watch?v=-k81oI4UgJU
+2024-08-07 15:42:55,174 - INFO - Trying to get video info
+2024-08-07 15:42:56,874 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:56,874 - INFO - Processing link 280/284: https://www.youtube.com/watch?v=pJmgYOHvkxU
+2024-08-07 15:42:56,874 - INFO - Trying to get video info
+2024-08-07 15:42:58,450 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:42:58,450 - INFO - Processing link 281/284: https://www.youtube.com/watch?v=BOGxjHKRFR0
+2024-08-07 15:42:58,450 - INFO - Trying to get video info
+2024-08-07 15:43:00,383 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:43:00,383 - INFO - Processing link 282/284: https://www.youtube.com/watch?v=uuMx7mFW9uI
+2024-08-07 15:43:00,384 - INFO - Trying to get video info
+2024-08-07 15:43:01,743 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:43:01,743 - INFO - Processing link 283/284: https://www.youtube.com/watch?v=YwN20KZ_ryA
+2024-08-07 15:43:01,743 - INFO - Trying to get video info
+2024-08-07 15:43:03,277 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
+2024-08-07 15:43:03,277 - INFO - Processing link 284/284: https://www.youtube.com/watch?v=miEXytsjaqI
+2024-08-07 15:43:03,278 - INFO - Trying to get video info
+2024-08-07 15:43:04,623 - INFO - Video information saved to ../data/video_info/The_Wire_News.csv
